@@ -28,54 +28,6 @@ function Experience() {
           <div className="card-logo w-1/8">
             <img
               className="company-logo"
-              src="./Airtribe_logo.jpg"
-              alt="company-logo"
-              width={150}
-            />
-          </div>
-          <div className="job-info w-7/8">
-            <div className="card-top-section flex justify-between">
-              <div className="left">
-                <h3 className="text-3xl font-bold">
-                  AI First Software Engineering Corse
-                </h3>
-                <p className="text-2xl">Airtribe</p>
-              </div>
-              <div className="right">
-                <p className="font-bold">Feb 2026 - Current</p>
-                <p>Online</p>
-              </div>
-            </div>
-            <div className="card-bottom-section">
-              <p className="text-2xl">
-                <ul>
-                  <li>
-                    Started an intensive software engineering program focused on
-                    Data Structures & Algorithms, System Design, and Full-Stack
-                    Development with AI.
-                  </li>
-                  <li>
-                    Built end-to-end web applications using Angular, Java,
-                    MySQL, and Spring Boot, following industry best practices.
-                  </li>
-                  <li>
-                    Solved algorithmic problems covering arrays, linked lists,
-                    stacks, queues, graphs, dynamic programming, and greedy
-                    techniques.
-                  </li>
-                  <li>
-                    Developed RESTful APIs and implemented authentication,
-                    authorization, and secure backend architecture.
-                  </li>
-                </ul>
-              </p>
-            </div>
-          </div>
-        </div>
-        <div className="card flex">
-          <div className="card-logo w-1/8">
-            <img
-              className="company-logo"
               src="./husys-logo.png"
               alt="company-logo"
               width={150}
