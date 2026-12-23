@@ -60,6 +60,45 @@ function Education() {
         <div className="card">
           <div className="card-heading">
             <h2 className="text-3xl font-bold">
+              AI First Software Engineering Corse
+            </h2>
+            <div className="flex items-center justify-between">
+              <p className="text-2xl font-bold">Java, Spring Boot, MySql</p>
+              <span className="font-bold">2026</span>
+            </div>
+          </div>
+          <div className="card-content flex items-center">
+            <img
+              className="education-logo"
+              src="./Airtribe_logo.jpg"
+              alt="univercity-logo"
+              width={170}
+            />
+            <ul className="card-paragraph text-2xl">
+              <li>
+                Started an intensive software engineering program focused on
+                Data Structures & Algorithms, System Design, and Full-Stack
+                Development with AI.
+              </li>
+              <li>
+                Built end-to-end web applications using Angular, Java, MySQL,
+                and Spring Boot, following industry best practices.
+              </li>
+              <li>
+                Solved algorithmic problems covering arrays, linked lists,
+                stacks, queues, graphs, dynamic programming, and greedy
+                techniques.
+              </li>
+              <li>
+                Developed RESTful APIs and implemented authentication,
+                authorization, and secure backend architecture.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div className="card">
+          <div className="card-heading">
+            <h2 className="text-3xl font-bold">
               Dr.Babasaheb Ambedkar Technological University
             </h2>
             <div className="flex items-center justify-between">

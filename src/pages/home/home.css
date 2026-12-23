@@ -10,7 +10,6 @@
 h2 {
   color: rgb(0, 28, 85);
   margin-bottom: 20px;
-  margin-bottom: 20px;
 }
 
 .profession {
@@ -47,7 +46,7 @@ h2 {
   margin-inline: 10px;
 }
 
-li {
+.what-i-do li {
   margin-top: 10px;
   margin-bottom: 10px;
   line-height: 50px;
