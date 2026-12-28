@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
-import "./loader.css";
+import "./Loader.css";
 
 function Page({ children }) {
   const ref = useRef(null);
