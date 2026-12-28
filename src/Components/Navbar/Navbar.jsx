@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import "./navbar.css";
 
 const links = [
-  { name: "Home", path: "/" },
+  { name: "Home", path: "/home" },
   { name: "Education", path: "/education" },
   { name: "Experience", path: "/experience" },
   { name: "Projects", path: "/projects" },
@@ -16,7 +16,7 @@ function Navbar() {
 
   return (
     <nav className="site-nav">
-      <Link to="/" className="logo" onClick={() => setOpen(false)}>
+      <Link to="/home" className="logo" onClick={() => setOpen(false)}>
         <h1>&lt; Portfolio /&gt;</h1>
       </Link>
 
@@ -35,7 +35,7 @@ function Navbar() {
           <li key={link.name}>
             <NavLink
               to={link.path}
-              end={link.path === "/"}
+              end
               onClick={() => setOpen(false)}
               className={({ isActive }) => (isActive ? "active-link" : "")}
             >
