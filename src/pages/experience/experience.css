@@ -1,25 +1,91 @@
+.experience {
+  padding-inline: 12px;
+  color: rgb(0, 28, 85);
+  overflow-wrap: break-word;
+}
+
 .experience .top-content {
+  gap: 24px;
   margin-top: 150px;
   margin-bottom: 150px;
 }
 
+.experience .hero-img {
+  display: block;
+  width: min(100%, 600px);
+  height: auto;
+  margin-inline: auto;
+}
+
+.experience .main-title {
+  font-size: clamp(1.6rem, 1.2rem + 2vw, 3rem);
+}
+
+.experience .subtitle {
+  font-size: clamp(1rem, 0.85rem + 0.8vw, 1.6rem);
+}
+
+.experience .intro,
+.experience .description {
+  font-size: clamp(0.9rem, 0.85rem + 0.25vw, 1.1rem);
+  line-height: 1.6;
+}
+
+.experience .experience-section {
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.experience .job {
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 0 14px rgba(4, 3, 2, 0.2);
+}
+
 .experience .card-logo {
-  padding: 10px;
   display: flex;
+  flex-shrink: 0;
   justify-content: center;
   align-items: center;
+  width: 100%;
+}
+
+.experience .company-logo {
+  width: clamp(80px, 22vw, 120px);
+  height: auto;
 }
 
 .experience .job-info {
-  padding: 20px;
+  flex: 1;
+  min-width: 0;
 }
 
-.job-info .card-top-section .left h3 {
-  color: rgb(0, 28, 85);
-  margin-bottom: 5px;
+.experience .card-top-section {
+  gap: 4px 16px;
 }
 
-.job-info .card-bottom-section p {
-  padding: 15px;
-  color: rgb(0, 28, 85);
+.experience .card-top-section p {
+  margin: 0;
+}
+
+.experience h3 {
+  margin-bottom: 4px;
+  font-size: clamp(1.1rem, 0.95rem + 0.8vw, 1.7rem);
+}
+
+.experience .description {
+  margin-top: 12px;
+}
+
+.experience .footer {
+  padding-block: 16px;
+  font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+  .experience .card-logo {
+    width: 140px;
+  }
 }

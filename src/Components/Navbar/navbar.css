@@ -1,29 +1,71 @@
-nav {
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px clamp(12px, 3vw, 30px);
   background-color: rgb(0, 28, 85);
   color: white;
-  padding: 10px;
 }
 
-h1 {
-  font-family:monospace;
+.site-nav a {
+  color: white;
+  text-decoration: none;
 }
 
-/* CSS for links */
+.site-nav .logo h1 {
+  margin: 0;
+  font-family: monospace;
+  font-weight: 700;
+  font-size: clamp(1.3rem, 1rem + 1.5vw, 2.2rem);
+}
 
-ul {
+.site-nav .nav-links {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
   list-style: none;
 }
 
-a {
-  padding: 15px;
-  font-size: 20px;
+.site-nav .nav-links a {
+  display: block;
+  padding: 8px 12px;
+  font-size: clamp(14px, 0.8rem + 0.25vw, 16px);
   font-weight: 500;
 }
 
-a:hover {
-    color: orange;
+.site-nav .nav-links a:hover,
+.site-nav .nav-links a.active-link {
+  color: orange;
 }
 
-.active-link {
-  color: orange;
+.site-nav .menu-btn {
+  display: none;
+  padding: 4px 10px;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 4px;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Mobile aur chhota tablet */
+@media (max-width: 767px) {
+  .site-nav .menu-btn {
+    display: block;
+  }
+
+  .site-nav .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+
+  .site-nav .nav-links.open {
+    display: flex;
+  }
 }
