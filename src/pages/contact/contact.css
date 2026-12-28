@@ -1,37 +1,74 @@
-.contact .top-content {
-  margin-top: 100px;
-  margin-bottom: 50px;
+.contact {
+  padding: 0 12px;
+  color: rgb(0, 28, 85);
+  overflow-wrap: break-word;
 }
 
-.contact .top-content .left img {
-  border-radius: 100%;
-  border: 10px solid rgb(0, 28, 85);
+.contact .top-content,
+.contact .address {
+  gap: 24px;
+  margin-top: 160px;
+}
+
+.contact .profile-img {
+  display: block;
+  width: min(75%, 380px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin-inline: auto;
+  border: clamp(5px, 1.5vw, 10px) solid rgb(0, 28, 85);
+  border-radius: 50%;
   background-color: white;
 }
 
-.download-resume-button {
-  margin-top: 10px;
-  padding: 10px 20px;
-  background-color: rgb(0, 28, 85);
-  color: white;
-  border-radius: 6px;
-  font-family: Arial, Helvetica, sans-serif;
+.contact .main-title {
+  font-size: clamp(1.6rem, 1.2rem + 2vw, 3rem);
 }
 
-.download-resume-button:hover {
-  cursor: pointer;
+.contact .info {
+  margin-block: 6px;
+  font-size: clamp(0.9rem, 0.85rem + 0.25vw, 1.1rem);
+  line-height: 1.6;
+}
+
+.contact .info a {
+  color: inherit;
+}
+
+.contact .contact-links {
+  gap: 16px;
+  margin-block: 16px;
+}
+
+.contact .contact-links img {
+  width: clamp(34px, 8vw, 46px);
+  height: auto;
+}
+
+.contact .action-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background-color: rgb(0, 28, 85);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
+  text-decoration: none;
+}
+
+.contact .action-button:hover {
   background-color: rgb(18, 61, 148);
 }
 
-.address {
-  margin-top: 100px;
+.contact .map-img {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+  margin-inline: auto;
 }
 
-.address .left p {
-  padding: 10px;
-}
-
-.contact-links a:hover {
-  cursor: pointer;
-  color: black;
+.contact .footer {
+  padding-block: 24px 16px;
+  font-size: 1rem;
 }

@@ -1,54 +1,96 @@
-.education .top-content {
-  margin-top: 150px;
-}
-
-.eduaction-chart {
-  margin-top: 180px;
-}
-
-.right p {
+.education {
+  padding-inline: 12px;
   color: rgb(0, 28, 85);
+  overflow-wrap: break-word;
 }
 
-.right,
-.left {
-  padding: 20px;
+.education .top-content {
+  margin-top: 160px;
+  margin-bottom: 160px;
+  gap: 24px;
 }
 
-.education-links {
-  margin-top: 20px;
+.education .hero-img {
+  display: block;
+  width: min(100%, 600px);
+  height: auto;
+  margin-inline: auto;
 }
 
-.education-link {
-  padding: 5px;
-  margin: 10px;
+.education .main-title {
+  font-size: clamp(1.6rem, 1.2rem + 2vw, 3rem);
 }
 
-/* card css  */
+.education .subtitle {
+  font-size: clamp(1rem, 0.85rem + 0.8vw, 1.6rem);
+}
 
-.card {
-  margin-top: 100px;
-  margin-bottom: 50px;
-  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); */
-  box-shadow: 0 0px 22px rgba(4, 3, 2, 1.3);
+.education .education-links {
+  margin-top: 12px;
+  gap: 20px;
+}
+
+.education .education-link {
+  width: auto;
+  height: clamp(32px, 8vw, 50px);
+}
+
+.education .eduaction-chart {
+  max-width: 1100px;
+  margin: clamp(32px, 8vw, 100px) auto 0;
+}
+
+.education .card {
+  margin-bottom: 32px;
+  border: 0;
   border-radius: 10px;
+  box-shadow: 0 0 14px rgba(4, 3, 2, 0.5);
   overflow: hidden;
 }
 
-.card-heading {
+.education .card-heading {
+  padding: 16px;
   background-color: rgba(14, 107, 168, 0.467);
-  color: rgb(0, 28, 85);
-  padding: 20px;
 }
 
-.card-content {
-  padding: 20px;
+.education .card-heading h2 {
+  font-size: clamp(1.1rem, 0.95rem + 0.8vw, 1.8rem);
 }
 
-.education-logo {
-  margin-inline: 20px;
+.education .card-meta {
+  gap: 4px 16px;
 }
 
-.card-paragraph {
-  color: rgb(0, 28, 85);
+.education .card-meta p {
+  margin: 0;
+  font-size: clamp(0.95rem, 0.85rem + 0.4vw, 1.3rem);
+}
+
+.education .card-content {
+  gap: 16px;
+  padding: 16px;
+}
+
+.education .education-logo {
+  flex-shrink: 0;
+  width: clamp(90px, 25vw, 160px);
+  height: auto;
+}
+
+.education .card-paragraph {
+  min-width: 0;
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  font-size: clamp(0.9rem, 0.85rem + 0.25vw, 1.1rem);
+  line-height: 1.6;
+}
+
+.education .card-paragraph li {
+  margin-block: 8px;
+}
+
+.education .footer {
+  padding-block: 16px;
+  font-size: 1rem;
 }
